@@ -1,0 +1,59 @@
+body {
+  margin: 40px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+  }
+
+  .content {
+    grid-area: content;
+  }
+
+  .header {
+    grid-area: header;
+  }
+
+  .footer {
+    grid-area: footer;
+  }
+
+
+  .wrapper {
+    display: grid;
+    width: 90%;
+    grid-gap: 10px;
+    grid-template-columns: 10% 10% 10% 10%;
+    grid-template-areas:
+    "....... header header"
+    "sidebar content content"
+    "footer  footer  footer";
+    background-color: #dadbeb;
+    color: #6bd698;
+  }
+
+
+.box {
+  background-color: #5c7fcc83;
+  color: #9363c9e7;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 150%;
+}
+
+.header,
+.footer {
+  background-color: #ae7ddb;
+}
+
+.photo {
+  width:100%;
+  height: auto;
+   background-color: #5c7fcc83;
+  color: #9363c9e7;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 150%;
+
+
+}
